@@ -1,0 +1,38 @@
+#include<stdio.h>
+int main(){
+	int x1,y1;
+	scanf("%d %d",&x1,&y1);
+	int arr[x1][y1];
+	for(int i=0;i<x1;i++){
+		for(int j=0;j<y1;j++){
+		
+	scanf("%d",&arr[i][j] );
+		}
+	}
+	int x2,y2;
+	scanf("%d %d",&x2,&y2);
+	int arr2[x2][y2];
+	for(int i=0;i<x2;i++){
+		for(int j=0;j<y2;j++){
+				scanf("%d",&arr2[i][j] );
+		}
+	}
+	int arr3[x1][y2];
+	for(int i=0;i<x1;i++){
+		for(int j=0;j<y2;j++){
+			long long sum=0;
+			for(int k=0;k<y1;k++){
+				sum+=arr[i][k]*arr2[k][j];
+			}
+			arr3[i][j]=sum;
+		}
+	}
+	
+	for(int i=0;i<x1;i++){
+		for(int j=0;j<y2;j++){
+			printf("%d ",arr3[i][j]);
+		}
+		printf("\n");
+	}
+	
+}
